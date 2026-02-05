@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | [Blogr]</title>
+
+  
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav-bar">
+      <div class="nav-left">
+      <div class="logo">
+        <img src="./images/logo.svg" alt="Blogr logo">
+      </div>
+
+      <button class="hamburger" id="hamburgerBtn">
+        <img src="./images/icon-hamburger.svg" alt="menu" class="hamburger-icon">
+        <img src="./images/icon-close.svg" alt="close" class="close-icon" style="display: none; position: absolute; left: 0; top: 0;">
+      </button>
+
+      <div class="nav-menu">
+          <div class="nav-select" data-menu="product">
+            <p>Product</p>
+            <img src="./images/icon-arrow-light.svg" alt="arrow icon">
+            <div class="nav-dropdown">
+              <a href="#">Overview</a>
+              <a href="#">Pricing</a>
+              <a href="#">Marketplace</a>
+              <a href="#">Features</a>
+              <a href="#">Integrations</a>
+            </div>
+          </div>
+          <div class="nav-select" data-menu="company">
+            <p>Company</p>
+            <img src="./images/icon-arrow-light.svg" alt="arrow icon">
+            <div class="nav-dropdown">
+              <a href="#">About</a>
+              <a href="#">Team</a>
+              <a href="#">Blog</a>
+              <a href="#">Careers</a>
+            </div>
+          </div>
+          <div class="nav-select" data-menu="connect">
+            <p>Connect</p>
+            <img src="./images/icon-arrow-light.svg" alt="arrow icon">
+            <div class="nav-dropdown">
+              <a href="#">Contact</a>
+              <a href="#">Newsletter</a>
+              <a href="#">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="auth">
+        <a href="#login">Login</a>
+        <button class="btn-start">Sign Up</button>
+      </div>
+    
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-card">
+      <div class="mobile-header">
+        <img src="./images/logo.svg" alt="Blogr logo" style="width: 80px;">
+        <button class="close-btn" id="closeBtn">✕</button>
+      </div>
+
+      <button class="mobile-link" data-menu="product-mobile">
+        Product <img src="./images/icon-arrow-dark.svg" alt="arrow" class="mobile-arrow">
+      </button>
+      <div class="mobile-submenu" id="product-mobile" style="display: none;">
+        <a href="#">Overview</a>
+        <a href="#">Pricing</a>
+        <a href="#">Marketplace</a>
+        <a href="#">Features</a>
+        <a href="#">Integrations</a>
+      </div>
+
+      <button class="mobile-link" data-menu="company-mobile">
+        Company <img src="./images/icon-arrow-dark.svg" alt="arrow" class="mobile-arrow">
+      </button>
+      <div class="mobile-submenu" id="company-mobile" style="display: none;">
+        <a href="#">About</a>
+        <a href="#">Team</a>
+        <a href="#">Blog</a>
+        <a href="#">Careers</a>
+      </div>
+
+      <button class="mobile-link" data-menu="connect-mobile">
+        Connect <img src="./images/icon-arrow-dark.svg" alt="arrow" class="mobile-arrow">
+      </button>
+      <div class="mobile-submenu" id="connect-mobile">
+        <a href="#">Contact</a>
+        <a href="#">Newsletter</a>
+        <a href="#">LinkedIn</a>
+      </div>
+
+      <hr style="margin: 20px 0; border: none; border-top: 1px solid #e5e7eb;">
+
+      <div class="mobile-auth">
+        <a href="#login">Login</a>
+        <button class="btn-start" style="width: 100%;">Sign Up</button>
+      </div>
+    </div>
+  </div>
+   
+    <div class="hero-content">
+      <h1>A modern publishing platform</h1>
+      <p>Grow your audience and build your online brand</p>
+      <div class="hero-buttons">
+        <button class="btn-start">Start for Free</button>
+        <button class="btn-outline">Learn More</button>
+      </div>
+    </div>
+  </header>
+  <main>
+
+  <section class="section-1">
+    <h2 class="title">Designed for the future</h2>
+    <div class="content-1">
+      <div class="intro">
+        <h3>Introducing an extensible editor</h3>
+        <p>Blogr features an exceedingly intuitive interface which lets you focus on one thing: creating content. 
+           The editor supports management of multiple blogs and allows easy manipulation of embeds such as images, 
+           videos, and Markdown. Extensibility with plugins and themes provide easy ways to add functionality or 
+           change the looks of a blog.</p>
+        <h3>Robust content management</h3>
+        <p>Flexible content management enables users to easily move through posts. Increase the usability of your blog 
+           by adding customized categories, sections, format, or flow. With this functionality, you’re in full control.
+        </p>
+      </div>
+      <div class="image-box">
+        <img src="./images/illustration-editor-desktop.svg" alt="editor image"/>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section-2">
+    <div class="content-2">
+      <div class="phone-container">
+       <img src="./images/illustration-phones.svg" alt="phone image"/>
+      </div>
+      <div class="infra">
+        <h3>State of the Art Infrastructure</h3>
+        <p>With reliability and speed in mind, worldwide data centers provide the backbone for ultra-fast connectivity. 
+           This ensures your site will load instantly, no matter where your readers are, keeping your site competitive.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-3">
+    <div class="content-3">
+      <div class="laptop-img">
+        <img src="./images/illustration-laptop-desktop.svg" alt="laptop image">
+      </div>
+      <div class="tools">
+        <h3>Free, open, simple</h3>
+        <p>Blogr is a free and open source application backed by a large community of helpful developers. It supports 
+           features such as code syntax highlighting, RSS feeds, social media integration, third-party commenting tools, 
+           and works seamlessly with Google Analytics. The architecture is clean and is relatively easy to learn.</p>
+        <h3>Powerful tooling</h3>
+        <p>Batteries included. We built a simple and straightforward CLI tool that makes customization and deployment a breeze, but
+           capable of producing even the most complicated sites.</p>
+      </div>
+    </div>
+  </section>
+  </main>  
+
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="logo">
+        <img src="./images/logo.svg" alt="Blogr logo">
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <p>Overview</p>
+        <p>Pricing</p>
+        <p>Marketplace</p>
+        <p>Features</p>
+        <p>Integrations</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <p>About</p>
+        <p>Team</p>
+        <p>Blog</p>
+        <p>Careers</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <p>Contact</p>
+        <p>Newsletter</p>
+        <p>LinkedIn</p>
+      </div>
+    </div>
+  
+  </footer>
+ 
+  <script>
+    // Toggle nav dropdowns (desktop)
+    (function(){
+      const items = document.querySelectorAll('.nav-select');
+      items.forEach(el=>{
+        el.addEventListener('click', function(e){
+          e.stopPropagation();
+          items.forEach(i=>{ if(i!==el) i.classList.remove('open'); });
+          el.classList.toggle('open');
+        });
+      });
+      document.addEventListener('click', ()=>{
+        items.forEach(i=>i.classList.remove('open'));
+      });
+    })();
+
+    // Mobile hamburger menu
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const hamburgerIcon = hamburgerBtn.querySelector('.hamburger-icon');
+    const closeIcon = hamburgerBtn.querySelector('.close-icon');
+    const closeBtn = document.getElementById('closeBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    hamburgerBtn.addEventListener('click', ()=>{
+      hamburgerBtn.classList.add('active');
+      hamburgerIcon.style.display = 'none';
+      closeIcon.style.display = 'block';
+      mobileMenu.classList.add('active');
+    });
+    
+    closeBtn.addEventListener('click', ()=>{
+      hamburgerBtn.classList.remove('active');
+      hamburgerIcon.style.display = 'block';
+      closeIcon.style.display = 'none';
+      mobileMenu.classList.remove('active');
+    });
+    
+    // Close menu when clicking outside
+    mobileMenu.addEventListener('click', (e)=>{
+      if(e.target === mobileMenu) {
+        hamburgerBtn.classList.remove('active');
+        hamburgerIcon.style.display = 'block';
+        closeIcon.style.display = 'none';
+        mobileMenu.classList.remove('active');
+      }
+    });
+
+    // Mobile submenu toggle
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+    mobileLinks.forEach(link=>{
+      link.addEventListener('click', function(){
+        const menuId = this.dataset.menu;
+        const submenu = document.getElementById(menuId);
+        if(submenu) {
+          submenu.style.display = submenu.style.display === 'none' ? 'block' : 'none';
+          this.classList.toggle('open');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
