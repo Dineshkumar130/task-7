@@ -4,6 +4,11 @@
     box-sizing: border-box;
     font-family: 'overpass', sans-serif;
 }
+img, svg, picture {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
 body{
     color:antiquewhite;
     line-height: 1.6;
@@ -179,27 +184,39 @@ body{
 .mobile-menu {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.5);
-  display: none;
-  justify-content: center;
-  align-items: flex-start;
-  padding-top: 20px;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: flex-end; /* align card to right edge */
+  align-items: stretch;
+  padding: 0;
   z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.8s ease;
 }
 
 .mobile-menu.active {
-  display: flex;
+  opacity: 1;
+  pointer-events: auto;
 }
 
-/* Mobile Card */
+/* Mobile Card (slides in from the right) */
 .mobile-card {
   background: white;
   width: 90%;
   max-width: 380px;
-  border-radius: 8px;
+  height: 100vh;
+  border-radius: 8px 0 0 8px;
   padding: 24px;
+  padding-top: 80px;
   text-align: center;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  box-shadow: -20px 0 40px rgba(0, 0, 0, 0.2);
+  transform: translateX(100%);
+  transition: transform 0.8s cubic-bezier(0.2,0.8,0.2,1);
+}
+
+.mobile-menu.active .mobile-card {
+  transform: translateX(0);
 }
 
 .mobile-header {
@@ -239,8 +256,8 @@ body{
 }
 
 .mobile-arrow {
-  width: 14px;
-  height: 14px;
+  width: 10px;
+  height: 10px;
   margin-left: 8px;
   display: inline-block;
   vertical-align: middle;
@@ -307,6 +324,9 @@ body{
   gap: 20px;
 }
 
+
+/* SECTION 1 */
+
 .section-1 {
   padding: 80px 80px;
   overflow: hidden;
@@ -350,12 +370,14 @@ body{
 .image-box img {
   position : relative;
   top: -130px;
-  right: -100px;
-  width: 140%;
+  right: -245px;
+  width: 100%;
   max-width: 2000px;
   overflow: hidden;
+  display: block;
 }
 
+/* SECTION 2 */
 .section-2 {
   background-image: url(./images/bg-pattern-circles.svg), linear-gradient(to right, hsl(237, 17%, 21%), hsl(237, 23%, 31%));
   padding: 20px 80px;
@@ -566,11 +588,15 @@ body{
     flex-direction: column-reverse;
   }
 
+  .image-box {
+    overflow: hidden;
+  }
+
   .image-box img {
-    position: static;
+    position: relative;
     width: 100%;
     top: 0;
-    right: 0;
+    right: -40px;
     margin-bottom: 0;
   }
 
@@ -671,10 +697,10 @@ body{
   }
 
   .laptop-img img {
-    position: static;
+    position: relative;
     width: 100%;
     top: 0;
-    left: 0;
+    left: -6%;
     margin-bottom: 20px;
     height: auto;
     max-width: none;
@@ -742,26 +768,39 @@ body{
 .mobile-menu {
   position: fixed;
   inset: 0;
-  background: rgba(0,0,0,0.2);
-  display: none;
-  justify-content: center;
-  align-items: flex-start;
-  padding-top: 80px;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  padding: 0;
   z-index: 999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.8s ease;
 }
 
 .mobile-menu.active {
-  display: flex;
+  opacity: 1;
+  pointer-events: auto;
 }
 
-/* WHITE CARD */
+/* WHITE CARD (mobile-specific tweaks) */
 .mobile-card {
   background: white;
   width: 90%;
   max-width: 350px;
-  border-radius: 10px;
+  height: 100vh;
+  border-radius: 10px 0 0 10px;
   padding: 20px;
+  padding-top: 80px;
   text-align: center;
+  transform: translateX(100%);
+  transition: transform 0.8s cubic-bezier(0.2,0.8,0.2,1);
+  box-shadow: -12px 0 30px rgba(0,0,0,0.15);
+}
+
+.mobile-menu.active .mobile-card {
+  transform: translateX(0);
 }
 
 /* HEADER */
@@ -811,11 +850,5 @@ body{
 }
 
 /* SHOW ONLY ON MOBILE */
-@media (max-width: 768px) {
-  .hamburger {
-    display: none;
-  }
+/* end of mobile styles */
 }
-
-}
-
